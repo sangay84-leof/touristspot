@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tourist Spots</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Explore Beautiful Destinations</h1>
+            <p>Discover amazing tourist spots around the world</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Search & Filter Section -->
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Search by name or location..." />
+
+            <div class="filters">
+                <button class="filter-btn" data-category="all">All</button>
+                <button class="filter-btn" data-category="Nature">Nature</button>
+                <button class="filter-btn" data-category="Cultural">Cultural</button>
+                <button class="filter-btn" data-category="Adventure">Adventure</button>
+                <button class="filter-btn" data-category="City">City</button>
+            </div>
+        </section>
+
+        <!-- Tourist Cards Section -->
+        <section id="spotsContainer" class="card-grid"></section>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <span id="closeModal" class="close-btn">&times;</span>
+
+            <img id="modalImg" class="modal-main-img" alt="Spot Image" />
+
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+
+            <div class="info-box">
+                <p><strong>Best time:</strong> <span id="modalBestTime"></span></p>
+                <p><strong>Entry fee:</strong> <span id="modalEntryFee"></span></p>
+                <p><strong>How to reach:</strong> <span id="modalHowToReach"></span></p>
+            </div>
+
+            <div id="modalGallery" class="modal-gallery"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Tourist Explorer | Contact us</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
